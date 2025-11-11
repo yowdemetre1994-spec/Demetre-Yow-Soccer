@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Soccer — Demetre Yow</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="title-wrap">
+      <img class="soccer-ball" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Soccer_ball.svg" alt="Soccer ball illustration" />
+      <h1 class="site-title">Demetre Yow</h1>
+    </div>
+    <p class="subtitle">Topic: Soccer</p>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p>
+        Soccer (association football) is the world's most popular sport and is the subject of this page. I chose this topic because soccer brings people together across cultures, showcases teamwork and skill, and has a rich history and global community that I find inspiring — it combines athleticism, strategy, and passion in a way that makes it exciting to watch and play.
+      </p>
+      <p>
+        Learn more about soccer on Wikipedia: <a href="https://en.wikipedia.org/wiki/Association_football" target="_blank" rel="noopener noreferrer">Association football — Wikipedia</a>
+      </p>
+    </section>
+
+    <section class="lists">
+      <h2>Ordered list: Four important things about soccer</h2>
+      <ol>
+        <li>The basic rules (two teams of 11, 90 minutes, offside rule)</li>
+        <li>Key positions (goalkeeper, defenders, midfielders, forwards)</li>
+        <li>Major tournaments (FIFA World Cup, UEFA Champions League)</li>
+        <li>Essential skills (dribbling, passing, shooting, defending)</li>
+      </ol>
+
+      <h2>Unordered list: Four things soccer players practice</h2>
+      <ul>
+        <li>Ball control and first touch</li>
+        <li>Passing accuracy and vision</li>
+        <li>Fitness and endurance</li>
+        <li>Team communication and positioning</li>
+      </ul>
+    </section>
+
+    <section class="images">
+      <figure>
+        <img class="match-photo" src="https://upload.wikimedia.org/wikipedia/commons/2/21/Football_match_2006_FIFA_World_Cup.jpg" alt="Players competing in a soccer match" />
+        <figcaption>Example photo showing a game of soccer.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Demetre Yow</p>
+  </footer>
+
+  <script>
+    // Insert current year
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
